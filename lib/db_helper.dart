@@ -13,7 +13,7 @@ class DBHelper {
   Future<Database> initDB() async {
     final dbPath = await getDatabasesPath();
     final path = join(dbPath, 'products.db');
-
+    print(path);
     return await openDatabase(
       path,
       version: 1,
@@ -33,6 +33,7 @@ class DBHelper {
   Future<int> insertProduct(Product product) async {
     final db = await database;
     return await db.insert('products', product.toMap());
+
   }
 
   Future<List<Product>> getProducts() async {

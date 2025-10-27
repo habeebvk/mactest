@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:mactest/models/product_model.dart';
+import '../models/product_model.dart';
 
 class ProductListWidget extends StatelessWidget {
   final List<Product> products;
@@ -32,10 +32,12 @@ class ProductListWidget extends StatelessWidget {
         return Card(
           margin: const EdgeInsets.symmetric(vertical: 5),
           child: ListTile(
-            tileColor: Colors.white,
-            title: Text(product.name, style: GoogleFonts.poppins(fontWeight: FontWeight.w500,fontSize: 18)),
+            title: Text(product.name,
+                style: GoogleFonts.poppins(
+                    fontWeight: FontWeight.w500, fontSize: 18)),
             subtitle: Text(
-              'Description: ${product.description}\nPrice: ₹${product.price}',style: GoogleFonts.poppins(),
+              'Description: ${product.description}\nPrice: ₹${product.price}',
+              style: GoogleFonts.poppins(),
             ),
             trailing: Row(
               mainAxisSize: MainAxisSize.min,

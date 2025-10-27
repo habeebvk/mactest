@@ -13,10 +13,7 @@ class HomePage extends StatelessWidget {
       Navigator.push(
         context,
         MaterialPageRoute(
-          builder: (context) => DisplayData(
-            onEdit: (Product product) {}, // empty callbacks for now
-            onDelete: (int id) {},
-          ),
+          builder: (context) => DisplayData(),
         ),
       );
     }
